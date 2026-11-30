@@ -18,6 +18,20 @@
 
 两个版本功能完全一样。exe 未签名，Windows SmartScreen 提示时点「更多信息 → 仍要运行」。
 
+## 界面截图
+
+**闪光灯 E:91:01（本分支新增）**
+
+<img src="docs/screenshots/05-e9101.png" width="440">
+
+**原版四个页面（已汉化）**
+
+| 相机信息 | 安装应用 |
+| --- | --- |
+| <img src="docs/screenshots/01-info.png" width="330"> | <img src="docs/screenshots/02-install.png" width="330"> |
+| **参数调整** | **更新固件** |
+| <img src="docs/screenshots/03-tweaks.png" width="330"> | <img src="docs/screenshots/04-firmware.png" width="330"> |
+
 ## 使用步骤
 
 ### 1. 连接相机
