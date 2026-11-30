@@ -1,5 +1,18 @@
 #!/usr/bin/env python3
-"""A simple gui interface"""
+"""A simple gui interface (Chinese build).
+
+本文件基于 ma1co 的 Sony-PMCA-RE（pmca-gui.py），增加了中文界面与
+「闪光灯 E:91:01」页面。
+
+E:91:01 的复位方法并非本项目发现，来源见 docs/E9101.md：
+  - 方法首发于 OpenMemories-Tweak issue #145，由 peppersass 定位到
+    设置区属性 0x000e0004（报错时 00 00 00 00 01 00 00 00，清零即复位）
+  - ma1co 提供了 OpenMemories-Tweak 与 Sony-PMCA-RE 两项工具
+  - 早期固件逆向来自 nex-hack 社区
+
+Sony-PMCA-RE: https://github.com/ma1co/Sony-PMCA-RE (MIT, Copyright (c) 2015 ma1co)
+issue #145:    https://github.com/ma1co/OpenMemories-Tweak/issues/145
+"""
 import io
 import json
 import os
